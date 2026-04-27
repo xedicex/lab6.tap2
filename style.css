@@ -1,0 +1,28 @@
+table {
+    width: 100%;
+    border: 1px solid black;
+}
+
+.bashliq {
+    background-color: #2c3e50;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+.ag-setir { background-color: white; }
+.boz-setir { background-color: #f2f2f2; }
+.movcud {
+    background-color: #2ecc71;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+}
+.bitib {
+    background-color: #e74c3c;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+}
